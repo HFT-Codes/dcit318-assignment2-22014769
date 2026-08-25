@@ -22,6 +22,8 @@ dotnet run --project AbstractDemo/AbstractDemo.csproj
 dotnet run --project InterfaceDemo/InterfaceDemo.csproj
 ```
 
-## Notes
+## Cloning the Repository
+Use Git to download the repository to your computer:
 
-These programs were created to match the assignment requirements and produce the expected demonstration output.
+git clone https://github.com/HFT-Codes/dcit318-assignment2-22014769.git
+cd dcit318-assignment1-22014769
